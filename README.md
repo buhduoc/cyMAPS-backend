@@ -96,10 +96,6 @@ cyMAPS API
   
 --------------------------------------
 
-**RECORDATORIO: ESTO FUE PROBADO EN UN PC LOCAL, ESTO PUEDE CONTENER ERRORES EN OTROS COMPUTADORES DE MOMENTO**
-
---------------------------------------
-
 # Microservicios
 
 | Microservicio | Puerto | Función |
