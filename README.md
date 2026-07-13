@@ -148,7 +148,7 @@ Autenticación mediante JWT.
 POST /auth/login
 ```
 
-| Email | Contraseña |
+| email | password |
 |------------------------|----------------|
 | admin@cymaps.cl | cymaps123 |
 | nicolas@cymaps.cl | nico321 |
