@@ -56,12 +56,12 @@ cyMAPS API
  
 # Versiones
 
-  |Versión|   |Estado|          |Fecha|
-  |---------| |---------------| |----------------|
-  |1.0 |      |Funcional|       |18/05/2026|
-  |1.1|       |Funcional|       |19/05/2026|
-  |1.2|       |Funcional |      |26/05/2026|
-  |**1.3** |  |**Funcional**|   |**13/07/2026**|
+  | Versión |   | Estado|           | Fecha |
+  | --------- | | --------------- | | ---------------- |
+  | 1.0 |      | Funcional |       | 18/05/2026 |
+  | 1.1 |       | Funcional |       | 19/05/2026 |
+  | 1.2 |       | Funcional |      | 26/05/2026 |
+  | **1.3** |  | **Funcional** |   | **13/07/2026** |
 
 ## Documentación de versiones
 
