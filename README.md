@@ -1,75 +1,165 @@
 # cyMAPS - backend
 
-Proyecto Fullstack 2026 - DUOC UC 
+Proyecto Fullstack 2026 - FULLSTACK 1
 
 ## Miembros
 
 * **Nicolas Oyarzo**
 * **Alexander Gutierrrez**
 
-## Versiones
+```
+cyMAPS API
+│
+├── API Gateway
+│   ├── Login
+│   ├── Usuarios
+│   ├── Rutas
+│   ├── Comentarios
+│   ├── Disponibilidad
+│   ├── Geolocalización
+│   ├── Personalización
+│   ├── Historial
+│   ├── Imágenes
+│   └── Mapas
+│
+└── Microservicios (Pruebas directas)
+    ├── ms-usuarios
+    ├── ms-rutas
+    ├── ms-comentarios
+    ├── ms-disponibilidad
+    ├── ms-geolocalización
+    ├── ms-personalización
+    ├── ms-historial
+    ├── ms-imágenes
+    └── ms-mapas
+```
 
-| Version | Funcional/NoFuncional | Fecha |
-| ------------ | ------------ | --------- |
-| Version 1.0    | Funcional  | 18/05/2026 |
-| Version 1.1 | "Funcional" | 19/05/2026 |
-| Version 1.2 | "Funcional" | 26/05/2026 |
-
-## Documentacion de Versiones
-
-* **Version 1.0**
-* Version base del programa, funcional con laragon, no funcional entre microservicios.
 --------------------------------------
-  | Microservicios | Port |
-  | ------------ | ------------ |
-  | ms-comentarios | 8089 |
-  | ms-comunidad | 8088 |
-  | ms-disponibilidad | 8087 |
-  | ms-geolocalizacion | 8086 |
-  | ms-historial | 8085 |
-  | ms-imagenes | 8084 |
-  | ms-mapas | 8083 |
-  | ms-personalizacion | 8082 |
-  | ms-rutas | 8081 |
-  | ms-usuarios | 8080 |
 
+## Tecnologías utilizadas
+
+-   Java 21
+-   Spring Boot 3.3
+-   Spring Security
+-   Spring Cloud Gateway
+-   Spring WebClient
+-   Spring Data JPA
+-   Spring Validation
+-   Spring HATEOAS
+-   MySQL
+-   Flyway
+-   JWT (Auth0)
+-   Maven
+-   Postman
+
+ --------------------------------------
+ 
+# Versiones
+
+  Versión   Estado          Fecha
+  --------- --------------- ----------------
+  1.0       Funcional       18/05/2026
+  1.1       Funcional       19/05/2026
+  1.2       Funcional       26/05/2026
+  **1.3**   **Funcional**   **13/07/2026**
+
+## Documentación de versiones
+
+### Versión 1.0
+
+-   Versión base del proyecto.
+-   Funcionamiento local con Laragon.
+-   Microservicios independientes.
+
+### Versión 1.1
+
+-   Comunicación entre microservicios mediante WebClient.
+-   Validación entre servicios.
+
+### Versión 1.2
+
+-   Corrección de errores.
+-   Mejoras de estabilidad.
+-   Actualización de controladores y seguridad.
+
+### Versión 1.3
+
+-   API Gateway.
+-   JWT compartido.
+-   HATEOAS.
+-   Validaciones.
+-   GlobalExceptionHandler.
+-   Flyway.
+-   Logs.
+-   Tests (2 endpoints con 5 pruebas por endpoint).
+-   Documentación Postman.
+  
 --------------------------------------
 
-* **Version 1.1**
-* Version 1.1 del programa, funcional con laragon, ahora funciona entre microservicios (esto fue probado en pc local),
-las conexiones son las siguientes:
---------------------------------------
-| Microservicios | Funcional/NoFuncional |
-| ------------ | ------------ |
-| ms-usuario + ms-rutas + ms-comentarios | Funcional |
-| ms-usuarios + ms-personalizacion | Funcional |
-| ms-ruta + ms-imagenes | Funcional |
-| ms-usuarios + ms-ruta + ms-historial | Funcional |
-| ms-usuarios + ms-geolocalizaciones | Funcional |
-| ms-ruta + ms-disponibilidades | Funcional |
-| ms-usuarios + ms-comunidad  | Funcional |
---------------------------------------
 **RECORDATORIO: ESTO FUE PROBADO EN UN PC LOCAL, ESTO PUEDE CONTENER ERRORES EN OTROS COMPUTADORES DE MOMENTO**
 
 --------------------------------------
 
-* **Version 1.2**
-* Version 1.2 del programa, todo funcional en pc local, actualizacion y arreglo a algunos microservicios.
+# Microservicios
+
+  Microservicio        Puerto   Función
+  -------------------- -------- ------------------
+  API Gateway          8090     Punto de entrada
+  ms-usuarios          8080     Usuarios y JWT
+  ms-rutas             8081     Gestión de rutas
+  ms-personalizacion   8082     Preferencias
+  ms-mapas             8083     Mapas
+  ms-imagenes          8084     Imágenes
+  ms-historial         8085     Historial
+  ms-geolocalizacion   8086     Geolocalización
+  ms-disponibilidad    8087     Disponibilidad
+  ms-comunidad         8088     Comunidad
+  ms-comentarios       8089     Comentarios
+  
 --------------------------------------
-| Microservicios | Funcional/NoFuncional |
-| ------------ | ------------ |
-| ms-usuario + ms-rutas + ms-comentarios | Funcional |
-| ms-usuarios + ms-personalizacion | Funcional |
-| ms-ruta + ms-imagenes | Funcional |
-| ms-usuarios + ms-ruta + ms-historial | Funcional |
-| ms-usuarios + ms-geolocalizaciones | Funcional |
-| ms-ruta + ms-disponibilidades | Funcional |
-| ms-usuarios + ms-comunidad  | Funcional |
---------------------------------------
+
 **RECORDATORIO: ESTO FUE PROBADO EN UN PC LOCAL, ESTO PUEDE CONTENER ERRORES EN OTROS COMPUTADORES DE MOMENTO**
 
 --------------------------------------
 
+# API Gateway
+
+Todas las solicitudes se realizan mediante:
+
+``` text
+http://localhost:8090
+```
+
+--------------------------------------
+
+# Seguridad
+
+Autenticación mediante JWT.
+
+1.  Login:
+
+``` http
+POST /auth/login
+```
+
+| Correo              | Contraseña    |
+| ------------------- | ------------- |
+| `admin@cymaps.cl`   | `cymaps123`   |
+| `nicolas@cymaps.cl` | `nico321`     |
+| `camila@cymaps.cl`  | `cymap21`     |
+| `diego@cymaps.cl`   | `45345346`    |
+| `vale@cymaps.cl`    | `5435435435G` |
+
+1.1 Extra:
+**Puedes modificarlo a tu gusto en el proyecto.**
+
+2.  Enviar el token:
+
+``` text
+Authorization: Bearer <TOKEN>
+```
+
+--------------------------------------
 ## Funcionamiento Microservicios
 * Todos los http de los Microservicios.
 
@@ -148,3 +238,18 @@ las conexiones son las siguientes:
 *    POST http://localhost:8080/api/usuarios
 *    PUT http://localhost:8080/api/usuarios/{id}
 *    DELETE http://localhost:8080/api/usuarios/{id}
+
+## Recomendaciones
+
+Se recomienda:
+- comprobar que cada microservicio funciona de manera independiente;
+- identificar si un error pertenece al Gateway o al microservicio;
+- probar endpoints durante el desarrollo;
+- depurar errores de autenticación, rutas o comunicación interna.
+- Ver los logs
+  
+-------------------------------------------
+
+**Proyecto desarrollado para la asignatura de Desarrollo Fullstack.**
+
+**Duoc UC - 2026**
