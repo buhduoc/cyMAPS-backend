@@ -1,6 +1,6 @@
 # cyMAPS - backend
 
-Proyecto Fullstack 2026 - FULLSTACK 1
+Proyecto desarrollado para la asignatura **Fullstack 1** (2026).
 
 ## Miembros
 
@@ -56,14 +56,12 @@ cyMAPS API
  
 # Versiones
 
-```text
 | Versión | Estado | Fecha |
-|----------|---------|------------|
+|----------|--------|------------|
 | 1.0 | Funcional | 18/05/2026 |
 | 1.1 | Funcional | 19/05/2026 |
 | 1.2 | Funcional | 26/05/2026 |
 | **1.3** | **Funcional** | **13/07/2026** |
-```
 
 ## Documentación de versiones
 
@@ -123,6 +121,16 @@ cyMAPS API
 --------------------------------------
 
 **RECORDATORIO: ESTO FUE PROBADO EN UN PC LOCAL, ESTO PUEDE CONTENER ERRORES EN OTROS COMPUTADORES DE MOMENTO**
+
+--------------------------------------
+
+## Ejecución
+
+1. Iniciar MySQL (Laragon).
+2. Ejecutar los microservicios.
+3. Ejecutar el API Gateway.
+4. Realizar el login para obtener el JWT.
+5. Consumir los endpoints mediante el API Gateway.
 
 --------------------------------------
 
@@ -247,12 +255,11 @@ Authorization: Bearer <TOKEN>
 
 ## Recomendaciones
 
-Se recomienda:
-- comprobar que cada microservicio funciona de manera independiente;
-- identificar si un error pertenece al Gateway o al microservicio;
-- probar endpoints durante el desarrollo;
-- depurar errores de autenticación, rutas o comunicación interna.
-- Ver los logs
+- Comprobar que cada microservicio funciona de manera independiente.
+- Identificar si un error pertenece al Gateway o al microservicio.
+- Probar los endpoints mediante Postman.
+- Revisar los logs para facilitar la depuración.
+- Verificar que el JWT sea válido antes de consumir endpoints protegidos.
   
 -------------------------------------------
 
