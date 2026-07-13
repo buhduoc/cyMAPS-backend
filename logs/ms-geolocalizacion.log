@@ -1,0 +1,45 @@
+2026-07-13T02:12:33.332-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] c.c.m.MsGeolocalizacionApplication       : Starting MsGeolocalizacionApplication using Java 21.0.11 with PID 22128 (C:\Users\hyh\Documents\cyMAPS-backend-master\ms-geolocalizacion\target\classes started by hyh in C:\Users\hyh\Documents\cyMAPS-backend-master)
+2026-07-13T02:12:33.338-04:00 DEBUG 22128 --- [ms-geolocalizacion] [restartedMain] c.c.m.MsGeolocalizacionApplication       : Running with Spring Boot v3.3.13, Spring v6.1.21
+2026-07-13T02:12:33.339-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] c.c.m.MsGeolocalizacionApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-07-13T02:12:33.409-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-13T02:12:33.410-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-13T02:12:34.877-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-13T02:12:35.040-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 154 ms. Found 1 JPA repository interface.
+2026-07-13T02:12:35.618-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=bc8f0b47-9df9-3899-ba5f-198f4bd47c79
+2026-07-13T02:12:36.746-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+2026-07-13T02:12:36.767-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-13T02:12:36.768-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2026-07-13T02:12:36.864-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-13T02:12:36.864-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3454 ms
+2026-07-13T02:12:36.995-04:00 DEBUG 22128 --- [ms-geolocalizacion] [restartedMain] c.c.m.Security.JwtAuthorizationFilter    : Filter 'jwtAuthorizationFilter' configured for use
+2026-07-13T02:12:37.165-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-13T02:12:37.641-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@752588d4
+2026-07-13T02:12:37.645-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-13T02:12:37.790-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-07-13T02:12:37.790-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-07-13T02:12:37.790-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.f.c.internal.license.VersionPrinter    : 
+2026-07-13T02:12:37.811-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/ms-geolocalizacion (MySQL 8.4)
+2026-07-13T02:12:37.824-04:00  WARN 22128 --- [ms-geolocalizacion] [restartedMain] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: MySQL 8.4 is newer than this version of Flyway and support has not been tested. The latest supported version of MySQL is 8.0.
+2026-07-13T02:12:38.089-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.245s)
+2026-07-13T02:12:38.191-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `ms-geolocalizacion`: 2
+2026-07-13T02:12:38.211-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.f.core.internal.command.DbMigrate      : Schema `ms-geolocalizacion` is up to date. No migration necessary.
+2026-07-13T02:12:38.927-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-13T02:12:39.039-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-07-13T02:12:39.097-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-13T02:12:39.527-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-13T02:12:40.807-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-13T02:12:40.849-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-13T02:12:42.327-04:00  WARN 22128 --- [ms-geolocalizacion] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-13T02:12:42.491-04:00  WARN 22128 --- [ms-geolocalizacion] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5e46343c-d036-4f3a-9440-68a39eaf5a96
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-07-13T02:12:42.518-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-07-13T02:12:45.340-04:00  WARN 22128 --- [ms-geolocalizacion] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-07-13T02:12:45.636-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+2026-07-13T02:12:45.660-04:00  INFO 22128 --- [ms-geolocalizacion] [restartedMain] c.c.m.MsGeolocalizacionApplication       : Started MsGeolocalizacionApplication in 12.888 seconds (process running for 14.262)
+2026-07-13T02:29:18.567-04:00  INFO 22128 --- [ms-geolocalizacion] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-13T02:29:18.572-04:00  INFO 22128 --- [ms-geolocalizacion] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-13T02:29:18.613-04:00  INFO 22128 --- [ms-geolocalizacion] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

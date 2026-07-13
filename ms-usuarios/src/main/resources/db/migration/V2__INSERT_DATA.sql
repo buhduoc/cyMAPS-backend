@@ -1,0 +1,26 @@
+INSERT INTO usuarios (nombre, email, password) VALUES
+                                                   (
+                                                       'Administrador',
+                                                       'admin@cymaps.cl',
+                                                       '$2y$10$zrHQX7sSxt.S.PhUbSkhd.mDcDCca.Ps/GoDyQ6J.ToD2JF1cFfbG'
+                                                   ),
+                                                   (
+                                                       'Nicolas',
+                                                       'nicolas@cymaps.cl',
+                                                       '$2y$10$AEZ3VbgjFKAtN099Dd8Fa.HjUj4jZZ0i.4YlJIYfGKmYrZ.dMJqUa'
+                                                   ),
+                                                   (
+                                                       'Camila',
+                                                       'camila@cymaps.cl',
+                                                       '$2y$10$Kttr7ubS1UIbWgkpPmf8wudtj/yfS4J/XMfQGLXLyf4a9MNKX5AZK'
+                                                   ),
+                                                   (
+                                                       'Diego',
+                                                       'diego@cymaps.cl',
+                                                       '$2y$10$mHAhumNORZaNcwqj9yc3Bef8LVj1ag1.8N3QSiqTxZFvWpGr5ROvi'
+                                                   ),
+                                                   (
+                                                       'Valentina',
+                                                       'vale@cymaps.cl',
+                                                       '$2y$10$yagvVEi0VnAjBrqBfYo8/.Mw/ckdFkHUuYZNi9ftwpiZWsgalWChe'
+                                                   );

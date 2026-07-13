@@ -1,0 +1,45 @@
+2026-07-13T02:12:44.484-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] c.c.m.MsComentariosApplication           : Starting MsComentariosApplication using Java 21.0.11 with PID 23176 (C:\Users\hyh\Documents\cyMAPS-backend-master\ms-comentarios\target\classes started by hyh in C:\Users\hyh\Documents\cyMAPS-backend-master)
+2026-07-13T02:12:44.492-04:00 DEBUG 23176 --- [ms-comentarios] [restartedMain] c.c.m.MsComentariosApplication           : Running with Spring Boot v3.3.13, Spring v6.1.21
+2026-07-13T02:12:44.493-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] c.c.m.MsComentariosApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-07-13T02:12:44.577-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-13T02:12:44.578-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-13T02:12:46.186-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-13T02:12:46.450-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 253 ms. Found 1 JPA repository interface.
+2026-07-13T02:12:47.150-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1f4ae851-2c84-3db0-89fc-0411162009ec
+2026-07-13T02:12:48.464-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8089 (http)
+2026-07-13T02:12:48.491-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-13T02:12:48.492-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2026-07-13T02:12:48.586-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-13T02:12:48.586-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4007 ms
+2026-07-13T02:12:48.913-04:00 DEBUG 23176 --- [ms-comentarios] [restartedMain] c.c.m.Security.JwtAuthorizationFilter    : Filter 'jwtAuthorizationFilter' configured for use
+2026-07-13T02:12:49.232-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-13T02:12:49.707-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1fbe9b9e
+2026-07-13T02:12:49.717-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-13T02:12:49.860-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-07-13T02:12:49.860-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-07-13T02:12:49.860-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.f.c.internal.license.VersionPrinter    : 
+2026-07-13T02:12:49.889-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/ms-comentarios (MySQL 8.4)
+2026-07-13T02:12:49.903-04:00  WARN 23176 --- [ms-comentarios] [restartedMain] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: MySQL 8.4 is newer than this version of Flyway and support has not been tested. The latest supported version of MySQL is 8.0.
+2026-07-13T02:12:49.982-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.065s)
+2026-07-13T02:12:50.008-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `ms-comentarios`: 2
+2026-07-13T02:12:50.013-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.f.core.internal.command.DbMigrate      : Schema `ms-comentarios` is up to date. No migration necessary.
+2026-07-13T02:12:50.219-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-13T02:12:50.291-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-07-13T02:12:50.335-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-13T02:12:50.697-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-13T02:12:51.943-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-13T02:12:51.989-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-13T02:12:53.358-04:00  WARN 23176 --- [ms-comentarios] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-13T02:12:53.492-04:00  WARN 23176 --- [ms-comentarios] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 79a0f9f3-f421-4a0b-970a-cb2b30c21a04
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-07-13T02:12:53.516-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-07-13T02:12:55.488-04:00  WARN 23176 --- [ms-comentarios] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-07-13T02:12:56.022-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8089 (http) with context path '/'
+2026-07-13T02:12:56.043-04:00  INFO 23176 --- [ms-comentarios] [restartedMain] c.c.m.MsComentariosApplication           : Started MsComentariosApplication in 12.203 seconds (process running for 13.246)
+2026-07-13T02:29:18.600-04:00  INFO 23176 --- [ms-comentarios] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-13T02:29:18.604-04:00  INFO 23176 --- [ms-comentarios] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-13T02:29:18.633-04:00  INFO 23176 --- [ms-comentarios] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

@@ -1,0 +1,46 @@
+2026-07-13T02:12:48.408-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] c.c.ms_comunidad.MsComunidadApplication  : Starting MsComunidadApplication using Java 21.0.11 with PID 22544 (C:\Users\hyh\Documents\cyMAPS-backend-master\ms-comunidad\target\classes started by hyh in C:\Users\hyh\Documents\cyMAPS-backend-master)
+2026-07-13T02:12:48.415-04:00 DEBUG 22544 --- [ms-comunidad] [restartedMain] c.c.ms_comunidad.MsComunidadApplication  : Running with Spring Boot v3.3.13, Spring v6.1.21
+2026-07-13T02:12:48.416-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] c.c.ms_comunidad.MsComunidadApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-07-13T02:12:48.503-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-13T02:12:48.504-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-13T02:12:50.393-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-13T02:12:50.564-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 160 ms. Found 1 JPA repository interface.
+2026-07-13T02:12:51.011-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=dbd47a4f-0bb1-363b-99b3-4ac616d09370
+2026-07-13T02:12:52.239-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-07-13T02:12:52.262-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-13T02:12:52.262-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2026-07-13T02:12:52.368-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-13T02:12:52.373-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3867 ms
+2026-07-13T02:12:52.638-04:00 DEBUG 22544 --- [ms-comunidad] [restartedMain] c.c.m.Security.JwtAuthorizationFilter    : Filter 'jwtAuthorizationFilter' configured for use
+2026-07-13T02:12:52.779-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-13T02:12:53.131-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5f46c54d
+2026-07-13T02:12:53.134-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-13T02:12:53.268-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-07-13T02:12:53.269-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-07-13T02:12:53.269-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.f.c.internal.license.VersionPrinter    : 
+2026-07-13T02:12:53.291-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/ms-comunidad (MySQL 8.4)
+2026-07-13T02:12:53.309-04:00  WARN 22544 --- [ms-comunidad] [restartedMain] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: MySQL 8.4 is newer than this version of Flyway and support has not been tested. The latest supported version of MySQL is 8.0.
+2026-07-13T02:12:53.373-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.053s)
+2026-07-13T02:12:53.398-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `ms-comunidad`: 2
+2026-07-13T02:12:53.401-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.f.core.internal.command.DbMigrate      : Schema `ms-comunidad` is up to date. No migration necessary.
+2026-07-13T02:12:53.575-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-13T02:12:53.666-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-07-13T02:12:53.718-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-13T02:12:54.156-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-13T02:12:54.223-04:00  WARN 22544 --- [ms-comunidad] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-13T02:12:55.374-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-13T02:12:55.441-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-13T02:12:56.611-04:00  WARN 22544 --- [ms-comunidad] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-13T02:12:56.759-04:00  WARN 22544 --- [ms-comunidad] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: df59f290-fad8-46e1-9d67-61a03aa4171e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-07-13T02:12:56.790-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-07-13T02:12:58.699-04:00  WARN 22544 --- [ms-comunidad] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-07-13T02:12:58.888-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-07-13T02:12:58.904-04:00  INFO 22544 --- [ms-comunidad] [restartedMain] c.c.ms_comunidad.MsComunidadApplication  : Started MsComunidadApplication in 11.082 seconds (process running for 12.191)
+2026-07-13T02:29:18.515-04:00  INFO 22544 --- [ms-comunidad] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-13T02:29:18.520-04:00  INFO 22544 --- [ms-comunidad] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-13T02:29:18.534-04:00  INFO 22544 --- [ms-comunidad] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
