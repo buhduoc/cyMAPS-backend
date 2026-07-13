@@ -102,21 +102,19 @@ cyMAPS API
 
 # Microservicios
 
-```text
 | Microservicio | Puerto | Función |
-|----------------------|--------|------------------|
-| API Gateway          | 8090   | Punto de entrada |
-| ms-usuarios          | 8080   | Usuarios y JWT |
-| ms-rutas             | 8081   | Gestión de rutas |
-| ms-personalizacion   | 8082   | Preferencias |
-| ms-mapas             | 8083   | Mapas |
-| ms-imagenes          | 8084   | Imágenes |
-| ms-historial         | 8085   | Historial |
-| ms-geolocalizacion   | 8086   | Geolocalización |
-| ms-disponibilidad    | 8087   | Disponibilidad |
-| ms-comunidad         | 8088   | Comunidad |
-| ms-comentarios       | 8089   | Comentarios |
-```
+|-------------------------|:------:|------------------------|
+| API Gateway | 8090 | Punto de entrada |
+| ms-usuarios | 8080 | Usuarios y JWT |
+| ms-rutas | 8081 | Gestión de rutas |
+| ms-personalizacion | 8082 | Preferencias |
+| ms-mapas | 8083 | Mapas |
+| ms-imagenes | 8084 | Imágenes |
+| ms-historial | 8085 | Historial |
+| ms-geolocalizacion | 8086 | Geolocalización |
+| ms-disponibilidad | 8087 | Disponibilidad |
+| ms-comunidad | 8088 | Comunidad |
+| ms-comentarios | 8089 | Comentarios |
   
 --------------------------------------
 
@@ -154,15 +152,13 @@ Autenticación mediante JWT.
 POST /auth/login
 ```
 
-```text
 | Correo | Contraseña |
-|----------------------|----------------|
-| admin@cymaps.cl      | cymaps123      |
-| nicolas@cymaps.cl    | nico321        |
-| camila@cymaps.cl     | cymap21        |
-| diego@cymaps.cl      | 45345346       |
-| vale@cymaps.cl       | 5435435435G    |
-```
+|------------------------|----------------|
+| admin@cymaps.cl | cymaps123 |
+| nicolas@cymaps.cl | nico321 |
+| camila@cymaps.cl | cymap21 |
+| diego@cymaps.cl | 45345346 |
+| vale@cymaps.cl | 5435435435G |
 
 1.1 Extra:
 **Puedes modificarlo a tu gusto en el proyecto.**
